@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>Settings – TwinMind</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Settings</h1>
+    <a href="index.html" class="btn-settings">← Back to App</a>
+  </header>
+
+  <main class="settings-form">
+
+    <label>Groq API Key
+      <input type="password" id="groq-api-key" placeholder="gsk_..." />
+    </label>
+
+    <label>Suggestion Prompt
+      <textarea id="prompt-suggestions" rows="6"></textarea>
+    </label>
+
+    <label>Detail Answer Prompt (on card click)
+      <textarea id="prompt-detail" rows="6"></textarea>
+    </label>
+
+    <label>Chat Prompt
+      <textarea id="prompt-chat" rows="6"></textarea>
+    </label>
+
+    <label>Suggestion Context Window (words)
+      <input type="number" id="ctx-suggestions" />
+    </label>
+
+    <label>Detail Answer Context Window (words)
+      <input type="number" id="ctx-detail" />
+    </label>
+
+    <button id="btn-save"> Save Settings</button>
+    <p id="save-msg" style="display:none; color: green;">Saved!</p>
+
+  </main>
+
+  <script src="js/settings.js"></script>
+</body>
+</html>

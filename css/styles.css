@@ -1,0 +1,226 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: sans-serif;
+  background: #0f0f0f;
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #1a1a1a;
+  border-bottom: 1px solid #333;
+}
+
+.btn-settings {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  flex: 1;
+  overflow: hidden;
+  gap: 1px;
+  background: #333;
+}
+
+.col {
+  background: #111;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+h2 { font-size: 14px; text-transform: uppercase; color: #888; }
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover { background: #1d4ed8; }
+
+#transcript-box, #suggestions-box, #chat-box {
+  flex: 1;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input-row input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+}
+
+footer {
+  padding: 12px 24px;
+  background: #1a1a1a;
+  border-top: 1px solid #333;
+  text-align: right;
+}
+
+/* Settings page */
+.settings-form {
+  max-width: 640px;
+  margin: 32px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 16px;
+}
+
+.settings-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.settings-form input,
+.settings-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+  font-size: 14px;
+  resize: vertical;
+}
+
+/* ── Suggestion Batches ───────────────────────────── */
+.suggestion-batch {
+  margin-bottom: 20px;
+}
+
+.batch-timestamp {
+  font-size: 11px;
+  color: #555;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ── Suggestion Cards ────────────────────────────── */
+.suggestion-card {
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-left: 3px solid #2563eb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.suggestion-card:hover {
+  background: #222;
+  border-left-color: #60a5fa;
+}
+
+/* Color-coded by type */
+.suggestion-card.type-question      { border-left-color: #7c3aed; }
+.suggestion-card.type-answer        { border-left-color: #16a34a; }
+.suggestion-card.type-talking_point { border-left-color: #d97706; }
+.suggestion-card.type-fact_check    { border-left-color: #dc2626; }
+.suggestion-card.type-clarification { border-left-color: #0891b2; }
+
+.type-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  display: block;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.suggestion-card p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e0e0e0;
+}
+
+/* ── Chat Messages ───────────────────────────────── */
+.chat-message {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  max-width: 90%;
+}
+
+.chat-message.user {
+  align-self: flex-end;
+  align-items: flex-end;
+  margin-left: auto;
+}
+
+.chat-message.assistant {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.chat-bubble {
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.chat-message.user .chat-bubble {
+  background: #2563eb;
+  color: white;
+  border-bottom-right-radius: 3px;
+}
+
+.chat-message.assistant .chat-bubble {
+  background: #1e1e1e;
+  color: #e0e0e0;
+  border: 1px solid #2a2a2a;
+  border-bottom-left-radius: 3px;
+}
+
+.chat-time {
+  font-size: 10px;
+  color: #555;
+  margin-top: 4px;
+  padding: 0 4px;
+}
+
+.suggestion-tag {
+  font-size: 10px;
+  color: #16a34a;
+  margin-bottom: 4px;
+  padding: 0 4px;
+}
+
+#chat-box {
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TwinMind Live Suggestions</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>TwinMind</h1>
+    <a href="settings.html" class="btn-settings"> Settings</a>
+  </header>
+
+  <!-- 3-Column Layout -->
+  <main class="app-grid">
+
+    <!-- LEFT: Transcript -->
+    <section class="col" id="col-transcript">
+      <h2>Transcript</h2>
+      <button id="btn-mic">🎙️ Start</button>
+      <div id="transcript-box"></div>
+    </section>
+
+    <!-- MIDDLE: Live Suggestions -->
+    <section class="col" id="col-suggestions">
+      <h2>Live Suggestions</h2>
+      <button id="btn-refresh">Refresh</button>
+      <div id="suggestions-box"></div>
+    </section>
+
+    <!-- RIGHT: Chat -->
+    <section class="col" id="col-chat">
+      <h2>Chat</h2>
+      <div id="chat-box"></div>
+      <div class="chat-input-row">
+        <input type="text" id="chat-input" placeholder="Ask something..." />
+        <button id="btn-send">Send</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Export -->
+  <footer>
+    <button id="btn-export">Export Session</button>
+  </footer>
+
+  <script src="js/settings.js"></script>
+<script src="js/transcription.js"></script>
+<script src="js/suggestions.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/export.js"></script>
+
+</body>
+</html>
